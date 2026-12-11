@@ -4,7 +4,7 @@ KEYTRACE is a browser-based project that demonstrates keyboard event handling in
 
 ## Live Demo
 
-[View KEYTRACE Live](YOUR_GITHUB_PAGES_LINK)
+https://pavanithaparthiban-ux.github.io/SCT_CS_Task-4/
 
 ## Features
 - Start and stop event recording
