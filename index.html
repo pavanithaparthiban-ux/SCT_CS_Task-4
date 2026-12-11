@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KEYTRACE | Security Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <span class="brand-icon">K</span>
+            <span>KEYTRACE</span>
+        </div>
+
+        <p class="nav-heading">WORKSPACE</p>
+
+       <a class="nav-link active" href="#dashboard">▦ &nbsp; Dashboard</a>
+<a class="nav-link" href="#event-simulator">⌨ &nbsp; Event Simulator</a>
+<a class="nav-link" href="#activity-logs">▤ &nbsp; Activity Logs</a>
+
+        <div class="sidebar-bottom">
+            <div class="security-card">
+                <span>◈</span>
+                <h4>Privacy Protected</h4>
+                <p>Local testing environment</p>
+            </div>
+            <p class="version">KEYTRACE v1.0.0</p>
+        </div>
+    </aside>
+
+    <main class="main-content" id="dashboard">
+
+        <header class="topbar">
+            <div>
+                <p class="breadcrumb">Workspace / Dashboard</p>
+                <h2>Security Dashboard</h2>
+            </div>
+            <div class="top-label">EDUCATIONAL SIMULATOR</div>
+        </header>
+
+        <section class="welcome">
+            <div>
+                <p class="eyebrow">CYBERSECURITY LABORATORY</p>
+                <h1>Keyboard Event Simulator</h1>
+                <p>Explore keyboard events in a controlled testing environment.</p>
+            </div>
+            <div class="welcome-icon">⌨</div>
+        </section>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <p>TOTAL EVENTS</p>
+                <h2 id="keyCount">0</h2>
+                <span>Recorded test events</span>
+            </div>
+
+            <div class="stat-card">
+                <p>SESSION STATUS</p>
+                <h2 id="logStatus">STOPPED</h2>
+                <span>Current simulator state</span>
+            </div>
+
+            <div class="stat-card">
+                <p>ENVIRONMENT</p>
+                <h2>LOCAL</h2>
+                <span>Browser-based testing</span>
+            </div>
+
+        </section>
+
+        <section class="workspace">
+
+           <div class="panel input-panel" id="event-simulator">
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">TEST ENVIRONMENT</p>
+                        <h3>Keyboard Input</h3>
+                    </div>
+                    <span class="panel-icon">⌨</span>
+                </div>
+
+                <p class="description">
+                    Type sample text below to generate keyboard events.
+                    Recording is limited to this input area.
+                </p>
+
+                <textarea
+                    id="keyboardInput"
+                    placeholder="Start typing your sample text here..."
+                ></textarea>
+
+                <div class="button-group">
+                    <button id="startBtn" class="btn-primary">
+                        Start Logging
+                    </button>
+
+                    <button id="stopBtn" class="btn-secondary">
+                        Stop Logging
+                    </button>
+                </div>
+            </div>
+
+            <div class="panel logs-panel" id="activity-logs">
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">EVENT MONITOR</p>
+                        <h3>Recorded Events</h3>
+                    </div>
+                    <span class="live-indicator">● LOCAL LOGS</span>
+                </div>
+
+                <pre id="logDisplay">No events recorded yet.</pre>
+
+                <div class="log-actions">
+                    <button id="downloadBtn" class="btn-primary">
+                        Download Logs
+                    </button>
+
+                    <button id="clearBtn" class="btn-secondary">
+                        Clear Logs
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="privacy-panel">
+            <div class="privacy-icon">◈</div>
+            <div>
+                <h3>Privacy & Security</h3>
+                <p>
+                    This educational simulator records keyboard events
+                    only inside the designated testing area.
+                    It does not monitor other applications or collect
+                    information in the background.
+                </p>
+            </div>
+        </section>
+
+        <footer>
+            KEYTRACE © 2026 · Educational Cybersecurity Project
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
